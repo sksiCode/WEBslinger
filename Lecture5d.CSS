@@ -1,0 +1,167 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+    img {
+    display: inline-block;
+    width: 45%;
+height:45%; 
+
+}
+
+.Header {
+    width:100%;
+    height: 15vh;
+    background-color: rgb(135, 173, 191);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-right: 8px;
+    padding-left: 8px;
+   position: sticky;
+   top: 0;
+    margin: 0;
+    align-items: center;
+}
+.strike{
+    text-decoration: line-through;
+}
+.First{
+flex-direction:row;
+padding:5px;
+border: solid 4px black;
+border-radius: 8px;
+background-color: rgb(216, 238, 147);
+color:black
+}
+.Second {
+flex-direction:row;
+padding:5px;
+color: rgb(147, 87, 225);
+border: solid 4px black;
+border-radius: 8px;
+background-color: rgb(201, 220, 124);
+color:black
+}
+
+a {
+    color: rgb(1, 17, 17);
+text-decoration: dashed;
+}
+
+.Products {
+     gap: 10%;
+      display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: center; */
+    align-items: center;
+width: 100%;
+height: auto;
+background-color: white;
+color: rgb(82, 108, 212);
+}
+
+.item {
+    width: 25%;
+    height: 40%;
+    flex-direction: column;
+    padding: 5vh;
+    border-radius: 15px;
+background-color: white;
+border: solid rgb(220, 240, 247);
+}
+
+.Bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ height: 9%;
+ padding: 3px;
+}
+.bottom2 {
+    display: flex;
+    flex-direction: column;
+    padding: 3px;
+    height: 15vh;
+    
+}
+
+.Home_page {
+    height: 100vh;
+    background-color: rgb(201, 220, 124);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10%;
+}
+
+.seconditem {
+    display: flex;
+    flex-direction: row;
+    background-color: bisque;
+    width: 40%;
+}
+.Customercare {
+    height: 100vh;
+    background-color: rgb(201, 220, 124);
+    margin: 0;
+    padding: 10vh;
+}
+
+.Aboutus {
+    height: 100vh;
+    background-color: rgb(201, 220, 124);
+      margin: 0;
+    padding: 10vh;
+    
+}
+.thirdone {
+    width: 20%;
+    background-color: bisque;
+}
+
+.Register {
+
+    height: 80vh;
+    background-color: rgb(201, 220, 124);
+    padding: 10vh;
+    color: rgb(2, 38, 74);
+   
+}
+
+.Login {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+     background-color: rgb(201, 220, 124);
+    padding: 10vh;
+    color: rgb(2, 38, 74);
+     border: 3px;
+     align-items: center;
+     justify-content: center;
+
+}
+
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+    
+
+}
+.Forgot {
+    height: 90vh;
+    background-color: rgb(201, 220, 124);
+    padding: 10vh;
+
+}
